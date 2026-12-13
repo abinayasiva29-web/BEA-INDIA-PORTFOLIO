@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BEA India Market Entry Portfolio — Abinaya Priyadharshini Sivakumar</title>
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --surface-soft: #f7f9fc;
+    --navy: #162b4d;
+    --navy-light: #244273;
+    --red: #c8102e;
+    --red-soft: #fdf2f4;
+    --green: #146c43;
+    --green-soft: #e9f7ef;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --ink: #1e293b;
+    --muted: #526071;
+    --border: #d8e0ea;
+    --shadow: 0 8px 24px rgba(22, 43, 77, 0.07);
+    --radius: 16px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(238, 241, 245, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+  }
+
+  .topbar-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .brand-mark {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 0.94rem;
+    letter-spacing: 0.02em;
+  }
+
+  .brand-badge {
+    background: var(--navy);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+  }
+
+  .nav-pills {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .nav-pills a {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+
+  .nav-pills a:hover {
+    background: var(--surface);
+    color: var(--navy);
+  }
+
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #1f3c6d 100%);
+    color: #ffffff;
+    border-radius: 22px;
+    padding: 40px 34px;
+    box-shadow: 0 16px 36px rgba(22, 43, 77, 0.16);
+    margin-bottom: 44px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: rgba(200, 16, 46, 0.18);
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.14);
+    color: #f8fafc;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 14px;
+    max-width: 780px;
+  }
+
+  .hero p {
+    color: #dbe4f0;
+    font-size: 1.02rem;
+    max-width: 740px;
+    margin-bottom: 24px;
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    font-size: 0.86rem;
+    color: #e2e8f0;
+  }
+
+  .hero-chip {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  /* Sections */
+  section {
+    margin-bottom: 50px;
+    scroll-margin-top: 84px;
+  }
+
+  .section-head {
+    margin-bottom: 20px;
+  }
+
+  .eyebrow {
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 6px;
+  }
+
+  .section-head h2 {
+    font-size: clamp(1.32rem, 2.4vw, 1.78rem);
+    color: var(--navy);
+    font-weight: 800;
+    margin-bottom: 6px;
+  }
+
+  .section-head p {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  /* Grids & Cards */
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 18px;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .interactive-card {
+    cursor: pointer;
+    position: relative;
+  }
+
+  .interactive-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--navy-light);
+    box-shadow: 0 12px 28px rgba(22, 43, 77, 0.11);
+  }
+
+  .tap-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--navy-light);
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-top: 12px;
+  }
+
+  .reveal-body {
+    display: none;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--border);
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+
+  .interactive-card.open .reveal-body {
+    display: block;
+    animation: fadeIn 0.22s ease;
+  }
+
+  .interactive-card.open .tap-hint {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .step-num {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 800;
+    color: var(--navy);
+    background: var(--bg);
+    padding: 4px 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+
+  .card h3 {
+    font-size: 1.06rem;
+    color: var(--navy);
+    margin-bottom: 8px;
+    font-weight: 750;
+  }
+
+  .card p {
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+
+  /* India Opportunity Strip */
+  .opportunity-banner {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--navy);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .opp-stat {
+    flex: 1 1 200px;
+  }
+
+  .opp-stat strong {
+    display: block;
+    font-size: 1.15rem;
+    color: var(--red);
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .opp-stat span {
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+
+  /* Platform Selector */
+  .platform-tabs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+
+  .tab-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn:hover {
+    border-color: var(--navy);
+  }
+
+  .tab-btn.active {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+    box-shadow: 0 6px 16px rgba(22, 43, 77, 0.18);
+  }
+
+  .platform-panel {
+    display: none;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+
+  .platform-panel.active {
+    display: block;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+
+  .badge-primary { background: var(--green-soft); color: var(--green); }
+  .badge-selective { background: var(--blue-soft); color: var(--blue); }
+  .badge-secondary { background: #fef3c7; color: #92400e; }
+  .badge-phase2 { background: var(--red-soft); color: var(--red); }
+
+  .detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  .detail-box {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 0.9rem;
+  }
+
+  .detail-box strong {
+    display: block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy);
+    margin-bottom: 5px;
+  }
+
+  /* Store Toggle */
+  .store-toggle {
+    display: inline-flex;
+    flex-wrap: wrap;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 4px;
+    margin-bottom: 20px;
+    gap: 4px;
+  }
+
+  .store-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 0.86rem;
+    padding: 9px 14px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .store-btn.active {
+    background: var(--red);
+    color: #fff;
+  }
+
+  .store-group {
+    display: none;
+  }
+
+  .store-group.active {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    animation: fadeIn 0.25s ease;
+  }
+
+  /* Price Comparison Bars */
+  .price-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+
+  .tier-row {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+  }
+
+  .tier-local { background: var(--green-soft); color: #114b30; }
+  .tier-gap { background: #fff8eb; border: 1px dashed #d97706; color: #78350f; font-weight: 600; }
+  .tier-imp { background: var(--blue-soft); color: #1e3a8a; }
+
+  /* Customs Stamp Stepper */
+  .stamp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+  }
+
+  .stamp-card {
+    background: var(--surface);
+    border: 2px dashed var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+  }
+
+  .stamp-card.stamped {
+    border-style: solid;
+    border-color: var(--green);
+    background: #fbfffd;
+  }
+
+  .stamp-mark {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--muted);
+  }
+
+  .stamp-card.stamped .stamp-mark {
+    background: var(--green-soft);
+    color: var(--green);
+  }
+
+  /* Closing Banner */
+  .closing-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--red);
+    border-radius: var(--radius);
+    padding: 26px 28px;
+    box-shadow: var(--shadow);
+    margin-top: 24px;
+  }
+
+  .closing-card h3 {
+    color: var(--navy);
+    font-size: 1.18rem;
+    margin-bottom: 10px;
+  }
+
+  .closing-card p {
+    color: var(--ink);
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+  }
+
+  .signoff {
+    font-size: 0.86rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 26px 20px; }
+    .topbar { padding: 10px 14px; }
+    .container { padding: 22px 14px 64px; }
+    .store-btn { width: 100%; text-align: left; }
+    .tab-btn { width: 100%; text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-mark">
+      <span class="brand-badge">APS · BEA</span>
+      <span>India Market-Entry Portfolio</span>
+    </div>
+    <nav class="nav-pills">
+      <a href="#journey">Journey</a>
+      <a href="#why-india">Why India</a>
+      <a href="#takeaways">Lessons</a>
+      <a href="#platforms">4 Platforms</a>
+      <a href="#pioneers">6 Brands</a>
+      <a href="#whitespace">35-SKU Audit</a>
+      <a href="#customs">Customs & Tier-2</a>
+      <a href="#csr">2027 Impact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <span class="hero-eyebrow">Nov 1, 2026 – Present · Research & Ground Synthesis</span>
+    <h1>Bridging Singapore Brands with Indian Ground Reality</h1>
+    <p>
+      What I learned, verified, and uncovered firsthand across India's e-commerce shelves, regulatory pathways, Tier-2 logistics, and social-impact opportunities while working with Business Engineers Asia (BEA).
+    </p>
+    <div class="hero-meta">
+      <span class="hero-chip">Abinaya Priyadharshini Sivakumar</span>
+      <span class="hero-chip">Data Researcher · Business Engineers Asia</span>
+      <span class="hero-chip">35 SKUs · 4 Platforms · 3 Metro Pin Codes</span>
+    </div>
+  </section>
+
+  <!-- 01. RESEARCH JOURNEY -->
+  <section id="journey">
+    <div class="section-head">
+      <div class="eyebrow">01 · My Research Arc</div>
+      <h2>How the work evolved from Day 1 to today</h2>
+      <p>Four connected phases moving from broad Indian retail mapping to SKU-level execution.</p>
+    </div>
+    <div class="grid-4">
+      <div class="card">
+        <span class="step-num">PHASE 01</span>
+        <h3>E-Commerce & Tier-2 Mapping</h3>
+        <p>Mapped India's quick-commerce surge alongside rising disposable demand in Tier-2 South Indian hubs like Coimbatore, Chennai, and Tiruchirappalli.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">PHASE 02</span>
+        <h3>4-Platform & Courier Audit</h3>
+        <p>Benchmarked Amazon India, BigBasket, JioMart, and Flipkart, plus intercity Tamil Nadu parcel partners (Delhivery, Shiprocket, Blue Dart).</p>
+      </div>
+      <div class="card">
+        <span class="step-num">PHASE 03</span>
+        <h3>FSSAI & Import Pathway</h3>
+        <p>Decoded post-Oct 2024 packaged water import rules: batch COA, customs-bonded label stickering, and ~5-day FICS port lab testing without overseas BIS plant audits.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">PHASE 04</span>
+        <h3>35-SKU Audit & 2027 CSR</h3>
+        <p>Conducted manual price and packaging checks across 35 listings for pioneer brands, and drafted 4 modern community initiatives for BEA's 2027 India chapter.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. WHY MARKET IN INDIA NOW (MARKETER'S EDGE) -->
+  <section id="why-india">
+    <div class="section-head">
+      <div class="eyebrow">02 · The Marketer's Advantage</div>
+      <h2>Why marketing in India works right now for Singapore & global brands</h2>
+      <p>From watching Indian buying habits on the ground, here is what brands gain by entering India today. Tap each card for details.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">BENEFIT 01 · TRUST HALO</span>
+        <h3>The "Singapore Origin" Quality Premium</h3>
+        <p>Indian families actively trade up for imported safety in baby care, hydration, and daily nutrition.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          In categories where parents worry about harsh chemicals or local counterfeits, a verified Singapore or international origin badge acts as an immediate trust shortcut—allowing brands to command healthy mid-to-premium margins without fighting ₹10 mass-market price wars.
+        </div>
+      </div>
+
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">BENEFIT 02 · DIGITAL-FIRST SCALE</span>
+        <h3>Test the Whole Country Without Physical Stores</h3>
+        <p>One compliant marketplace listing unlocks metro and Tier-2 demand simultaneously.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          Instead of spending years building offline distributor networks across 28 states, marketers can validate SKU pricing, pack sizes, and real customer reviews online in 3–6 months—using real sales data before committing to offline retail or HORECA.
+        </div>
+      </div>
+
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">BENEFIT 03 · TIER-2 UPGRADE WAVE</span>
+        <h3>Rising Tier-2 Spending With Lower Ad Noise</h3>
+        <p>Growth is no longer restricted to Mumbai, Delhi, and Bengaluru.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          Young professionals and families in Tier-2 cities like Coimbatore, Chennai, and Tiruchirappalli now shop on the exact same apps as metro buyers—giving early-mover international brands high brand recall and lower customer acquisition costs than saturated Western markets.
+        </div>
+      </div>
+
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">BENEFIT 04 · REPEAT SUBSCRIPTION HABITS</span>
+        <h3>Built-In Replenishment Engines</h3>
+        <p>Indian e-commerce platforms actively reward consumable brands with repeat-order tools.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          Features like Amazon's Subscribe & Save, multi-pack cases, and quick-commerce basket reminders turn one-time trial buyers of baby detergent, coffee pods, and mineral water into predictable monthly subscribers.
+        </div>
+      </div>
+    </div>
+
+    <div class="opportunity-banner">
+      <div class="opp-stat">
+        <strong>1 Listing → Nationwide Reach</strong>
+        <span>Reach affluent metro & Tier-2 households without upfront offline store overhead</span>
+      </div>
+      <div class="opp-stat">
+        <strong>Mid-Premium Whitespace</strong>
+        <span>Clear gap between ₹10–₹40 local staples and overpriced parallel imports</span>
+      </div>
+      <div class="opp-stat">
+        <strong>High Repeat Categories</strong>
+        <span>Baby care, specialty coffee & hydration drive strong monthly reorder velocity</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. BIGGEST TAKEAWAYS FROM THIBAN -->
+  <section id="takeaways">
+    <div class="section-head">
+      <div class="eyebrow">03 · Strategic Takeaways</div>
+      <h2>Key lessons I picked up from working with Thiban</h2>
+      <p>Tap each card to see how these principles shaped my research and analysis.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">LESSON 01</span>
+        <h3>"Hook, Don't Dump" Communication</h3>
+        <p>Keep decks sharp, uncluttered, and focused on decision-ready signals rather than walls of raw data.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          Giving prospective founders and stakeholders the exact price gap or shelf pattern—without burying them in every detail—invites follow-up conversations and faster decisions.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">LESSON 02</span>
+        <h3>Human Eyes Before AI</h3>
+        <p>Browsing platforms manually first uncovers packaging mechanics and live promos that automated scrapers miss.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          Automated tools miss live promo tags ("Har Din Sasta"), minimum order quantities, bottle cap designs, and fine-print manufacturing origins hidden inside product specs.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">LESSON 03</span>
+        <h3>Strategic Pitching vs. Pure Research</h3>
+        <p>Reviewing BEA's corporate and Uniquely Singapore pitch videos showed how language adapts to the audience.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          Saying "listed on key platforms" keeps BEA flexible, while spotlighting grants, 11-year RedMart 3PL proof, and one flat fee directly answers what Singapore SMEs care about most before committing.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">LESSON 04</span>
+        <h3>D2M Partnership Over Traditional Distributors</h3>
+        <p>Traditional "sign and wait" distribution erodes margins and brand control for overseas SMEs.</p>
+        <span class="tap-hint">Tap to expand</span>
+        <div class="reveal-body">
+          BEA's Direct-to-Market model—testing shelf-stable SKUs online first with real sales data before scaling into omnichannel retail—gives brands a low-risk soft landing in India.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. FOUR PLATFORMS PLAYBOOK -->
+  <section id="platforms">
+    <div class="section-head">
+      <div class="eyebrow">04 · Platform Playbook</div>
+      <h2>Four apps, four very different buyer mindsets</h2>
+      <p>Select a platform to see what my manual checks revealed and how BEA should use it.</p>
+    </div>
+
+    <div class="platform-tabs">
+      <button class="tab-btn active" onclick="showPlatform('amazon', this)">1. Amazon India (#1 Launchpad)</button>
+      <button class="tab-btn" onclick="showPlatform('bigbasket', this)">2. BigBasket bbnow (#2 Selective)</button>
+      <button class="tab-btn" onclick="showPlatform('jiomart', this)">3. JioMart (ShopAll vs. Quick)</button>
+      <button class="tab-btn" onclick="showPlatform('flipkart', this)">4. Flipkart (Phase 2 Volume)</button>
+    </div>
+
+    <div id="panel-amazon" class="platform-panel active">
+      <span class="badge badge-primary">Best Overall Starting Platform</span>
+      <h3>Amazon India — Brand Discovery, Imported Pricing & Pan-India Reach</h3>
+      <p>Deepest imported catalog across water, coffee pods, and natural baby care, reaching metro and Tier-2 buyers nationwide from a single listing.</p>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <strong>What I Observed on Shelf</strong>
+          Pushes multi-pack cases (24-pack Evian at ₹3,292; 50-pod Nespresso at ₹3,649) and hosts true imported baby detergents (Farlin ₹849, Attitude ₹4,848).
+        </div>
+        <div class="detail-box">
+          <strong>Seller & Marketer Benefit</strong>
+          Supports rich packaging storytelling, verified reviews, coupons, and Subscribe & Save repeat orders without dark-store slotting barriers.
+        </div>
+        <div class="detail-box">
+          <strong>Best Fit Pioneer Brands</strong>
+          Primary launchpad for all pioneer brands—especially Punto Italia/Podista pods, Happyganics, and Mineral Premium cases.
+        </div>
+      </div>
+    </div>
+
+    <div id="panel-bigbasket" class="platform-panel">
+      <span class="badge badge-selective">Best Selective Metro Add-On</span>
+      <h3>BigBasket (bbnow) — Single-Bottle Water & Affluent Metro Velocity</h3>
+      <p>Curated quick-commerce shelves in metro neighborhoods with lower brand clutter, though strict dark-store rules filter out slow-moving SKUs.</p>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <strong>What I Observed on Shelf</strong>
+          Only platform selling single imported 500ml water bottles (Evian ₹160, Untouched ₹131.25), while forcing 3x500ml multipacks on ₹10 Bisleri and stocking zero coffee pods across Chennai, Mumbai, and Bengaluru.
+        </div>
+        <div class="detail-box">
+          <strong>Seller & Marketer Benefit</strong>
+          High impulse conversion and strong trust among urban families shopping for daily baby care and premium hydration.
+        </div>
+        <div class="detail-box">
+          <strong>Best Fit Pioneer Brands</strong>
+          Selective metro entry for Mineral Premium 500ml single bottles and Happyganics baby care.
+        </div>
+      </div>
+    </div>
+
+    <div id="panel-jiomart" class="platform-panel">
+      <span class="badge badge-secondary">Strong Secondary Expansion</span>
+      <h3>JioMart (ShopAll vs. Quick) — Dual Mass & Imported Reach</h3>
+      <p>Operates a clear two-tier storefront: Quick focuses on ₹10 everyday staples, while ShopAll unlocks imported European brands at competitive prices.</p>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <strong>What I Observed on Shelf</strong>
+          Quick sells single ₹10 Bisleri/Kinley bottles, while ShopAll carries Lavazza 10-pod sleeves at ₹580 (vs. ₹899 on Amazon) and German Frosch 1.5L baby detergent at ₹1,495.
+        </div>
+        <div class="detail-box">
+          <strong>Seller & Marketer Benefit</strong>
+          Lower price friction on select imported SKUs backed by Reliance's wide Indian household reach.
+        </div>
+        <div class="detail-box">
+          <strong>Best Fit Pioneer Brands</strong>
+          Secondary expansion channel for Punto Italia/Podista capsules and Happyganics once Amazon traction is live.
+        </div>
+      </div>
+    </div>
+
+    <div id="panel-flipkart" class="platform-panel">
+      <span class="badge badge-phase2">Phase 2 Promotional Scale</span>
+      <h3>Flipkart — High-Discount Volume & Third-Party Reseller Market</h3>
+      <p>Heavily price-driven marketplace where shoppers hunt for deep percentage cuts rather than paying full premium for imported origin.</p>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <strong>What I Observed on Shelf</strong>
+          Frequent third-party MRP inflation (Nespresso 50-count listed at ₹9,999 MRP with "56% off" at ₹4,325) and higher minimum order quantities on low-ticket items.
+        </div>
+        <div class="detail-box">
+          <strong>Seller & Marketer Benefit</strong>
+          Strong volume velocity during promotional events ("Hot Deal" / "Flipkart Assured"), but weaker initial brand-building control.
+        </div>
+        <div class="detail-box">
+          <strong>Best Fit Pioneer Brands</strong>
+          Save for Phase 2 promotional bundles after brand pricing is anchored on Amazon and BigBasket.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. SIX PIONEER BRANDS & DUAL STORE -->
+  <section id="pioneers">
+    <div class="section-head">
+      <div class="eyebrow">05 · Pioneer Cohort & Dual Gateways</div>
+      <h2>Six pioneer brands mapped to BEA's two storefronts</h2>
+      <p>Switch between BEA's two store concepts and tap any brand card for launch insights.</p>
+    </div>
+
+    <div class="store-toggle">
+      <button class="store-btn active" onclick="showStore('uniquely', this)">Uniquely Singapore Store (4 Brands)</button>
+      <button class="store-btn" onclick="showStore('international', this)">Singapore International Store (2 Brands)</button>
+    </div>
+
+    <div id="store-uniquely" class="store-group active">
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">BEVERAGES</span>
+        <h3>Mineral Premium (500 ml)</h3>
+        <p>Positioned in the clear ₹46–₹131 gap between local spring water and European imports.</p>
+        <span class="tap-hint">Tap for strategy</span>
+        <div class="reveal-body">
+          Launch single 500ml bottles on BigBasket metro dark stores and 24-pack cases on Amazon India, backed by simplified COA + FICS port clearance.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">BABY CARE</span>
+        <h3>Happyganics</h3>
+        <p>Natural baby laundry detergent & bottle cleanser with strong price and tin/pump packaging edge.</p>
+        <span class="tap-hint">Tap for strategy</span>
+        <div class="reveal-body">
+          Undercuts true imports (₹849–₹4,848/L) while standing out against local pouches and plastic jugs through its 1.5kg reusable tin and pump bottles.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">WELLNESS</span>
+        <h3>Biogreen</h3>
+        <p>Plant-based organic nutrition tailored for health-conscious urban and Tier-2 Indian families.</p>
+        <span class="tap-hint">Tap for strategy</span>
+        <div class="reveal-body">
+          Leverage Singapore clean-label trust on Amazon India using Subscribe & Save bundles to build steady monthly household replenishment.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">SPECIALTY PET</span>
+        <h3>Hong Tai Aquarium</h3>
+        <p>Specialized aquatic care products suited for high-retention e-commerce discovery.</p>
+        <span class="tap-hint">Tap for strategy</span>
+        <div class="reveal-body">
+          Zero quick-commerce shelf noise; thrives on Amazon India where hobbyists search by exact technical quality and brand reliability.
+        </div>
+      </div>
+    </div>
+
+    <div id="store-international" class="store-group">
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">COFFEE PODS</span>
+        <h3>Punto Italia / Podista</h3>
+        <p>Nespresso & Dolce Gusto compatible capsules targeting the ₹58–₹90/pod imported tier.</p>
+        <span class="tap-hint">Tap for strategy</span>
+        <div class="reveal-body">
+          Skip BigBasket dark stores (0 capsules stocked across Chennai, Mumbai & Bengaluru) and focus directly on Amazon India and JioMart ShopAll.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">BABY HYGIENE</span>
+        <h3>Bebesup</h3>
+        <p>Premium Korean baby wipes and hygiene care backed by Singapore authorization and compliance.</p>
+        <span class="tap-hint">Tap for strategy</span>
+        <div class="reveal-body">
+          Tap strong Indian parent demand for Korean baby-care quality via Amazon multipack bundles and metro quick-commerce once initial reviews build.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. 35-SKU AUDIT & SHELF EYE OBSERVATIONS -->
+  <section id="whitespace">
+    <div class="section-head">
+      <div class="eyebrow">06 · 35-SKU Manual Audit & Shelf Eye</div>
+      <h2>Verified price tiers & packaging patterns from the ground</h2>
+      <p>Exact INR unit benchmarks gathered manually across BigBasket, Amazon, Flipkart, and JioMart.</p>
+    </div>
+
+    <div class="grid-3" style="margin-bottom: 22px;">
+      <div class="price-card">
+        <span class="step-num">WATER · 500 ML</span>
+        <h3>Mineral Premium Whitespace</h3>
+        <div class="tier-row tier-local"><strong>Local Mass & Spring:</strong> ₹10/btl (Bisleri, Kinley) · ₹27–₹46/btl (Vedica, Aava)</div>
+        <div class="tier-row tier-gap"><strong>Target Whitespace:</strong> Wide open middle tier between ₹46 and ₹131/bottle</div>
+        <div class="tier-row tier-imp"><strong>Imported Tier:</strong> ₹131.25–₹242.17/btl (Untouched, Evian, Perrier 330ml)</div>
+      </div>
+
+      <div class="price-card">
+        <span class="step-num">COFFEE · 10-POD SLEEVES</span>
+        <h3>Punto Italia / Podista Fit</h3>
+        <div class="tier-row tier-local"><strong>Local Aluminum Pods:</strong> ₹46.50–₹49.80/pod (KROFF, Coffeeza, Caramelly)</div>
+        <div class="tier-row tier-gap"><strong>Target Bracket:</strong> ₹58.00–₹89.90/pod imported European aluminum sleeve tier</div>
+        <div class="tier-row tier-imp"><strong>Imported Tier:</strong> ₹58–₹89.90/pod (Lavazza) · ₹72.98–₹86.50/pod (Nespresso)</div>
+      </div>
+
+      <div class="price-card">
+        <span class="step-num">BABY CARE · 1L & 500ML</span>
+        <h3>Happyganics Advantage</h3>
+        <div class="tier-row tier-local"><strong>Local Natural (~1L):</strong> ₹345–₹599/L (LuvLap, Mother Sparsh, Mamaearth, Chicco)</div>
+        <div class="tier-row tier-gap"><strong>Target Advantage:</strong> Beats imported prices while outclassing local pouches</div>
+        <div class="tier-row tier-imp"><strong>True Imports:</strong> ₹849/L (Farlin Taiwan) · ₹997/L (Frosch Germany) · ₹4,848 (Attitude)</div>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">SHELF INSIGHT 01</span>
+        <h3>Foreign Names Made in India</h3>
+        <p>Checking product specs proved Chicco 1L (₹599) and Pigeon 500ml Cleanser (₹354) are locally bottled.</p>
+        <span class="tap-hint">Tap to read more</span>
+        <div class="reveal-body">
+          Because Italian-named Chicco and Japanese-named Pigeon manufacture these SKUs inside India, true imported baby products sit at ₹849–₹4,848—giving Happyganics wide pricing room.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">SHELF INSIGHT 02</span>
+        <h3>Pump Bottles & Tins Win</h3>
+        <p>Dispenser mechanics directly influence parent convenience and perceived value.</p>
+        <span class="tap-hint">Tap to read more</span>
+        <div class="reveal-body">
+          Every leading Indian bottle cleanser uses a one-handed pump dispenser, while detergents rely on handled HDPE jugs or pouches (LuvLap's pouch on Flipkart was even priced ₹64 higher than its bottle!). Happyganics' 1.5kg tin and pump bottles stand out immediately.
+        </div>
+      </div>
+      <div class="card interactive-card" onclick="toggleCard(this)">
+        <span class="step-num">SHELF INSIGHT 03</span>
+        <h3>Multi-City Pin-Code Reality</h3>
+        <p>Verified across Chennai (600031), Mumbai (400001), and Bengaluru (560001).</p>
+        <span class="tap-hint">Tap to read more</span>
+        <div class="reveal-body">
+          BigBasket's quick-delivery dark stores carry zero coffee pods across all three metros and restrict single ₹10 water bottles to 3x500ml multipacks—confirming quick commerce is selective rather than universal.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. CUSTOMS & TIER-2 EXECUTION -->
+  <section id="customs">
+    <div class="section-head">
+      <div class="eyebrow">07 · Regulatory & Regional Execution</div>
+      <h2>Clearing customs cleanly & scaling into Tier-2 South India</h2>
+      <p>Tap each packaged water import step to mark it cleared, then see how Phase 2 scales into Tamil Nadu.</p>
+    </div>
+
+    <div class="stamp-grid" style="margin-bottom: 20px;">
+      <div class="stamp-card" onclick="toggleStamp(this)">
+        <span class="step-num">STEP 01</span>
+        <h3>Indian Importer Setup</h3>
+        <p>Active IEC + FSSAI Central Importer Licence ready before shipment.</p>
+        <span class="stamp-mark">TAP TO VERIFY</span>
+      </div>
+      <div class="stamp-card" onclick="toggleStamp(this)">
+        <span class="step-num">STEP 02</span>
+        <h3>Batch COA & No ReFoM</h3>
+        <p>Accredited lab Certificate of Analysis; plain water is exempt from ReFoM & overseas BIS plant audits.</p>
+        <span class="stamp-mark">TAP TO VERIFY</span>
+      </div>
+      <div class="stamp-card" onclick="toggleStamp(this)">
+        <span class="step-num">STEP 03</span>
+        <h3>Bonded Label Stickering</h3>
+        <p>FSSAI-compliant Indian MRP, importer details, and veg logo applied in customs-bonded warehouse.</p>
+        <span class="stamp-mark">TAP TO VERIFY</span>
+      </div>
+      <div class="stamp-card" onclick="toggleStamp(this)">
+        <span class="step-num">STEP 04</span>
+        <h3>FICS Port Lab Clearance</h3>
+        <p>Visual check + NABL lab sample testing cleared in ~5 working days for marketplace dispatch.</p>
+        <span class="stamp-mark">TAP TO VERIFY</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="step-num">PHASE 2 · SOUTH INDIA TIER-2 EXPANSION</span>
+      <h3>Extending Beyond Metros via Tamil Nadu Parcel Networks</h3>
+      <p>Once Amazon India and BigBasket validate metro velocity, expanding into rising South Indian Tier-2 hubs—<strong>Coimbatore, Chennai, and Tiruchirappalli</strong>—captures growing middle-class demand for trusted international baby care, beverages, and coffee without Mumbai/Delhi customer acquisition costs, supported by reliable intercity partners (<strong>Delhivery, Shiprocket, and Blue Dart</strong>).</p>
+    </div>
+  </section>
+
+  <!-- 08. 2027 SOCIAL IMPACT -->
+  <section id="csr">
+    <div class="section-head">
+      <div class="eyebrow">08 · Growth With Purpose (2027)</div>
+      <h2>Four next-generation community initiatives for BEA India</h2>
+      <p>Modern, high-leverage programs designed for today's generation—ready to lead locally in 2027.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="step-num">PILLAR 01 · CHILDREN'S HOME</span>
+        <h3>"Human Creativity + Safe AI Literacy" Lab</h3>
+        <p>Adopting a vetted Tamil Nadu children's home with consistent monthly nutrition support paired with bi-weekly weekend labs in storytelling, arts, and safe, practical AI/digital literacy.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">PILLAR 02 · WOMEN'S ASSOCIATIONS</span>
+        <h3>"Social Commerce & Brand-in-a-Box" Bootcamp</h3>
+        <p>Recurring monthly workshops teaching women's self-help groups how to brand and sell directly using smartphone photography, Canva packaging/labels, WhatsApp Business, and digital pricing.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">PILLAR 03 · YOUNG WOMEN CAREERS</span>
+        <h3>"Digital Portfolio & Remote Career" Launchpad</h3>
+        <p>Quarterly mentorship for first-generation college girls in Tier-2 towns—building AI-assisted workplace skills, resumes, and remote freelancing readiness backed by small BEA starter grants.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">PILLAR 04 · YOUNG FOUNDERS</span>
+        <h3>"Soul-Driven Young Founders" Cross-Border Fellowship</h3>
+        <p>Inspired by <em>Soul Over Code</em>, connecting early-stage, purpose-led Indian founders with Singapore mentors, virtual pitch circles, and international business immersion.</p>
+      </div>
+    </div>
+
+    <div class="closing-card">
+      <h3>Bridging Singapore Strategy with Indian Ground Reality</h3>
+      <p>
+        From manual 35-SKU shelf audits and FSSAI import checks to Tier-2 logistics and community leadership in Tamil Nadu, my goal is to serve as BEA's eyes, ears, and execution partner on the ground in India—helping Singapore brands land cleanly while building lasting social impact in 2027.
+      </p>
+      <div class="signoff">
+        Abinaya Priyadharshini Sivakumar · Data Researcher, Business Engineers Asia (India) &nbsp;|&nbsp; abinayasiva29@gmail.com &nbsp;|&nbsp; +91 96882 65259
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  function toggleCard(el) {
+    el.classList.toggle('open');
+    const hint = el.querySelector('.tap-hint');
+    if (hint) {
+      hint.textContent = el.classList.contains('open') ? 'Tap to collapse' : 'Tap to expand';
+    }
+  }
+
+  function showPlatform(id, btn) {
+    document.querySelectorAll('.platform-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('panel-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  function showStore(group, btn) {
+    document.querySelectorAll('.store-group').forEach(g => g.classList.remove('active'));
+    document.querySelectorAll('.store-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('store-' + group).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  function toggleStamp(el) {
+    el.classList.toggle('stamped');
+    const mark = el.querySelector('.stamp-mark');
+    if (mark) {
+      mark.textContent = el.classList.contains('stamped') ? '✓ VERIFIED READY' : 'TAP TO VERIFY';
+    }
+  }
+</script>
+
+</body>
+</html>
